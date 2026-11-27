@@ -1,0 +1,27 @@
+# /etc/caddy/Caddyfile
+#
+# openstudio.fans is on Cloudflare with the proxy on, so visitors reach Cloudflare and Cloudflare
+# reaches this server. Caddy still gets its own Let's Encrypt certificate (HTTP-01 passes through
+# the proxy), which lets Cloudflare's SSL mode be "Full (strict)". The plain-HTTP site below has no
+# redirect on purpose: with Cloudflare's "Flexible" mode the origin is fetched over HTTP, and a
+# redirect here would loop. Cloudflare does the HTTP -> HTTPS redirect for visitors.
+#
+# Caddy keeps the original Host header (SIWE checks it against the message domain).
+
+(app) {
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:3000
+}
+
+openstudio.fans, www.openstudio.fans {
+	import app
+}
+
+http://openstudio.fans, http://www.openstudio.fans {
+	import app
+}
+
+# The first address, kept working: sslip.io resolves 168-144-101-166.sslip.io to 168.144.101.166.
+168-144-101-166.sslip.io {
+	import app
+}

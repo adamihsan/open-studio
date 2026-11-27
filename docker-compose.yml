@@ -1,0 +1,22 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: osp-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: osp
+      POSTGRES_PASSWORD: osp
+      POSTGRES_DB: osp
+    ports:
+      # Non-default host port to avoid clashing with a local Postgres on 5432.
+      - "127.0.0.1:54329:5432"
+    volumes:
+      - osp-pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U osp -d osp"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  osp-pgdata:

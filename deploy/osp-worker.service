@@ -1,0 +1,20 @@
+[Unit]
+Description=Open Studio Protocol worker (pg-boss jobs + chain indexer)
+After=network-online.target postgresql.service
+Wants=network-online.target postgresql.service
+
+[Service]
+Type=simple
+User=osp
+Group=osp
+WorkingDirectory=/opt/osp/web
+Environment=NODE_ENV=production
+ExecStart=/opt/osp/web/node_modules/.bin/tsx src/worker/main.ts
+Restart=always
+RestartSec=5
+KillSignal=SIGTERM
+TimeoutStopSec=30
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

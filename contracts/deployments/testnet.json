@@ -1,0 +1,20 @@
+{
+  "attester": "0xb28847BB2616f4c519c843E8360D679dc843d7E9",
+  "blockNumber": 145034733,
+  "chainId": 97,
+  "characterLauncherFactory": "0x692514dDce686C9B7da07ae96037E798af62B81D",
+  "deployer": "0xb28847BB2616f4c519c843E8360D679dc843d7E9",
+  "launcherBeacon": "0xcB8E48F6084c774BFb45d9fC6658bA25cF7ed5f2",
+  "missionVaultFactory": "0xacAbCAef7bDb4b7551f9c7018d8197911eaE385D",
+  "mockXVerifier": false,
+  "name": "testnet",
+  "protocolRaiseBps": 500,
+  "protocolRevenueBps": 2000,
+  "protocolTreasury": "0xb28847BB2616f4c519c843E8360D679dc843d7E9",
+  "quoteToken": "0x190C989D5665a0e404B444b53CAE9AbCfb600157",
+  "vaultBeacon": "0xFdF613202F7752EEBDadA9925C3DBab63421421A",
+  "xVerifier": "0xf4310F5F10B8c562Ba988015E39B4A6326b6F482",
+  "xVerifierKind": "platform",
+  "xVerifierOwner": "0xb28847BB2616f4c519c843E8360D679dc843d7E9",
+  "xVerifierSigner": "0xb28847BB2616f4c519c843E8360D679dc843d7E9"
+}

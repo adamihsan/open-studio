@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+node_modules
+.data
+
+# build output
+dist
+dist-ssr
+.output
+.nitro
+.tanstack
+.vinxi
+*.tsbuildinfo
+*.local
+
+# OS
+.DS_Store
+
+# testnet seed script (throwaway wallet keys + progress)
+.seed-wallets.json
+.seed-testnet-state.json
+
+# code hand-off archives
+*.zip

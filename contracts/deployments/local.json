@@ -1,0 +1,18 @@
+{
+  "attester": "0xb28847BB2616f4c519c843E8360D679dc843d7E9",
+  "blockNumber": 145030313,
+  "chainId": 97,
+  "characterLauncherFactory": "0x73e603f06ccda629D8ab92D24371CcCA04B94E47",
+  "deployer": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "launcherBeacon": "0x301286b60ca4c593AB02d7cECb69Ebe2A325b399",
+  "missionVaultFactory": "0x6485c1dcC991FB7888A61fCD27DE3b2234A95359",
+  "mockXVerifier": true,
+  "name": "local",
+  "protocolRaiseBps": 500,
+  "protocolRevenueBps": 2000,
+  "protocolTreasury": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+  "quoteToken": "0x190C989D5665a0e404B444b53CAE9AbCfb600157",
+  "vaultBeacon": "0x6c6DC6ff01Bf6569CBFfd5d07e6f8d930aaC8B55",
+  "xVerifier": "0xe0D2A0819Dbf4226A66a76B12799A5B714BD1f38",
+  "xVerifierKind": "mock"
+}

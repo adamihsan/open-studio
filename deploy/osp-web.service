@@ -1,0 +1,19 @@
+[Unit]
+Description=Open Studio Protocol web (TanStack Start production build served by srvx)
+After=network-online.target postgresql.service
+Wants=network-online.target postgresql.service
+
+[Service]
+Type=simple
+User=osp
+Group=osp
+WorkingDirectory=/opt/osp/web
+# The app also reads /opt/osp/.env itself (web/src/server/load-env.ts); values set here win.
+Environment=NODE_ENV=production
+ExecStart=/opt/osp/web/node_modules/.bin/srvx serve --prod --entry dist/server/server.js --static ../client --host=127.0.0.1 --port=3000
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,19 @@
+{
+  "name": "open-studio-protocol",
+  "private": true,
+  "packageManager": "pnpm@12.10.1",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "db:up": "docker compose up -d --wait postgres",
+    "db:down": "docker compose down",
+    "db:push": "pnpm --filter web db:push",
+    "db:studio": "pnpm --filter web db:studio",
+    "dev": "pnpm --filter web dev",
+    "worker": "pnpm --filter web worker",
+    "dev:chain": "bash contracts/script/dev-chain.sh",
+    "typecheck": "pnpm --filter web typecheck",
+    "lint": "pnpm --filter web lint"
+  }
+}

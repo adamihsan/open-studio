@@ -1,0 +1,22 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "web",
+      "runtimeExecutable": "pnpm",
+      "runtimeArgs": ["dev"],
+      "port": 3210
+    },
+    {
+      "name": "web-testnet",
+      "runtimeExecutable": "env",
+      "runtimeArgs": [
+        "VITE_CHAIN_ENV=testnet",
+        "DATABASE_URL=postgres://osp:osp@127.0.0.1:54329/osp_testnet",
+        "pnpm",
+        "dev"
+      ],
+      "port": 3210
+    }
+  ]
+}

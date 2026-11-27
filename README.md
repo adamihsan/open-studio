@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="design/hero.webp" alt="Three creators holding up a sketch, a film strip and a glowing coin" width="100%">
+</p>
+
 # Open Studio Protocol
 
 A launchpad for character IP as a real-world asset (RWA) on BNB Chain, built on Flap's **Pool Launch** (Flap Track:
